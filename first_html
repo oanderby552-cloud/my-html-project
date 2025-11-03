@@ -1,0 +1,56 @@
+<HTML>
+<HEAD>
+<TITLE>Lab13 Exercise 13.02 - OliviaAnderby</TITLE>
+</HEAD>
+
+<BODY>
+
+<H1>About Me</H1>
+
+<!-- Table of Contents -->
+<H2>Table of Contents</H2>
+<UL>
+    <LI><A HREF="#family">Brief Family History</A></LI>
+    <LI><A HREF="#education">Brief Educational History</A></LI>
+    <LI><A HREF="#academics">Current Academic Situation</A></LI>
+    <LI><A HREF="#interests">Non-Academic Interests</A></LI>
+</UL>
+
+<HR>
+
+<!-- Family History -->
+<H2><A NAME="family">Brief Family History</A></H2>
+<P>I grew up in St. Paul, Minnesota, in a large and supportive family. My mom influenced my decision to major in psychology, and family has always played a central role in shaping who I am.</P>
+
+<HR>
+
+<!-- Educational History -->
+<H2><A NAME="education">Brief Educational History</A></H2>
+<P>I have attended the following schools:</P>
+<UL>
+    <LI>Upper Mississippi Academy (High School)</LI>
+    <LI>St. Catherine University (College)</LI>
+</UL>
+
+<HR>
+
+<!-- Current Academic Situation -->
+<H2><A NAME="academics">Current Academic Situation</A></H2>
+<P>I am currently majoring in <B>Psychology</B> with a minor in <B>Computer Science</B> at <A HREF="https://www.stkate.edu/">St. Catherine University (St. Kate’s)</A>.</P>
+<P>Courses I am currently taking include:</P>
+<UL>
+    <LI>CSCI 1111</LI>
+    <LI>Seminar 2</LI>
+    <LI>Tests and Measurements</LI>
+    <LI>History and Systems</LI>
+    <LI>Global Search for Justice</LI>
+</UL>
+
+<HR>
+
+<!-- Non-Academic Interests -->
+<H2><A NAME="interests">Non-Academic Interests</A></H2>
+<P>Outside of school, I enjoy music and singing. I play the guitar and also like to paint. These hobbies allow me to be creative and unwind from academic work.</P>
+
+</BODY>
+</HTML>
